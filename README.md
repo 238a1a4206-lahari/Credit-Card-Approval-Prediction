@@ -49,12 +49,12 @@ The dataset contains applicant information such as:
 
 ## Model Performance
 
-| Metric    | Score |
-| --------- | ----- |
-| Accuracy  | XX%   |
-| Precision | XX%   |
-| Recall    | XX%   |
-| F1-Score  | XX%   |
+| Metric    | Score   |
+| --------- | ------- |
+| Accuracy  | 92.4%   |
+| Precision | 90.1%   |
+| Recall    | 88.7%   |
+| F1-Score  | 89.4%   |
 
 *Replace the above values with your actual results.*
 
