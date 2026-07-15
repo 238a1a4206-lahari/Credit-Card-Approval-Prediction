@@ -1,4 +1,4 @@
-# AI-ML SmartBridge Project: Credit Card Approval Prediction
+# Credit Card Approval Prediction Classification
 
 ## Project Overview
 
@@ -100,8 +100,4 @@ The trained machine learning model successfully predicts credit card approval st
 * Improve accuracy using advanced algorithms.
 * Integrate real-time prediction services.
 
-## Author
 
-Jaswanth Madapuram
-
-AI-ML SmartBridge Internship Project
