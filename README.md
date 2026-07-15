@@ -89,9 +89,6 @@ python app.py
 
 4. Open the application in your browser.
 
-## Results
-
-The trained machine learning model successfully predicts credit card approval status based on applicant details and demonstrates strong predictive performance.
 
 ## Future Enhancements
 
@@ -99,5 +96,11 @@ The trained machine learning model successfully predicts credit card approval st
 * Build a user-friendly web interface.
 * Improve accuracy using advanced algorithms.
 * Integrate real-time prediction services.
+
+
+## Results
+
+The trained machine learning model successfully predicts credit card approval status based on applicant details and demonstrates strong predictive performance.
+
 
 
